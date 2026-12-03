@@ -29,6 +29,12 @@ npm run dev
 
 Vite akan menampilkan alamat lokal aplikasi di terminal (umumnya `http://localhost:3000`).
 
+## Deploy ke GitHub Pages
+
+Aplikasi ini berjalan sepenuhnya di browser, sehingga hasil build Vite dapat di-host sebagai situs statis tanpa server atau backend. Workflow GitHub Actions di `.github/workflows/deploy.yml` akan membangun dan menerbitkan situs setiap ada push ke branch `main`.
+
+Untuk mengaktifkan deploy, buka **Settings → Pages** pada repository GitHub, lalu pilih **GitHub Actions** sebagai build and deployment source. Setelah workflow berhasil, situs tersedia di `https://ranggawaridat.github.io/tumbuhsehat/`.
+
 ## Perintah yang tersedia
 
 ```bash
