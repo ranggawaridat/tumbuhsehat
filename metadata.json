@@ -1,0 +1,8 @@
+{
+  "name": "TumbuhSehat — Skrining Status Gizi & Tumbuh Kembang Balita",
+  "description": "Platform skrining mandiri status gizi dan deteksi dini risiko stunting balita untuk orang tua menggunakan metode Fuzzy Tsukamoto dengan visualisasi grafik yang mudah dipahami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
